@@ -1,6 +1,6 @@
 cask "treenote" do
-	version "1.0.11"
-	sha256 "ec40d69ca358065ff86ca4ab51f23ef8d2075ef2e0fd8cdd37d8694952bb763e"
+	version "1.0.12"
+	sha256 "807a1629e64d2d27e72f4e7cbd2218d51f190210e82544a243347b62e697abfb"
 
 	url "https://github.com/musukvl/treenote/releases/download/v#{version}/TreeNote-#{version}.dmg"
 	name "TreeNote"
